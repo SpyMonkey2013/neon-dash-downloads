@@ -1,0 +1,24 @@
+
+{
+  "name": "NEON DASH 22",
+  "identifier": "com.spymonkey2013.neondash22.source",
+  "apps": [
+    {
+      "name": "NEON DASH 22",
+      "bundleIdentifier": "com.spymonkey2013.neondash22",
+      "developerName": "SpyMonkey2013",
+      "subtitle": "A free neon rhythm platformer",
+      "localizedDescription": "Play NEON DASH 22, a completely free rhythm platformer featuring 22 stages, multiple game modes and custom levels.",
+      "iconURL": "https://raw.githubusercontent.com/SpyMonkey2013/neon-dash/main/favicon.png",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/SpyMonkey2013/neon-dash-downloads/releases/download/desktop-v2.0.0/NEON-DASH-22.ipa",
+          "size": 1456755,
+          "localizedDescription": "Initial iOS release."
+        }
+      ]
+    }
+  ]
+}
